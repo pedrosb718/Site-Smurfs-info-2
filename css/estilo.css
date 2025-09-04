@@ -276,3 +276,14 @@ span {
         display: block;
     }
 }
+.blocos h2{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid blue;
+    padding-left: 1.5rem;
+}
+.blocos p{
+    font-size: 1.8rem;
+    line-height: 1.7;
+    color: white;
+}
